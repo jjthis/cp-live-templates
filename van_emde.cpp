@@ -100,5 +100,10 @@ namespace vEB_tree_impl{// Author: wlzhouzhuan
     };
 } // namespace vEB_tree_impl
 using van_Emde_Boas_tree = vEB_tree_impl::vEB_tree_node<4>;
+/*
+ * 1 - 6  bit = 64
+ * 2 - 12 bit = 4096
+ * 4 - 24 bit = 16777216
+*/
 van_Emde_Boas_tree vEB;
 ////vEB.insert,erase,pre,suc...
